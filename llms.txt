@@ -1,0 +1,36 @@
+# mietblick
+
+> mietblick ist eine App für das iPhone, die Mieterinnen und Mietern in der Schweiz den eigenen Mietvertrag verständlich macht. Sie liest den Vertrag auf dem Gerät, rechnet Fristen und ordnet Fragen aus dem Mietalltag mit Quelle ein.
+
+## Auf einen Blick
+
+- Stand: bald im App Store
+- Für wen: Mieterinnen und Mieter in der Schweiz
+- Daten: kein Konto und kein Server, alles bleibt auf dem iPhone
+- Keine Rechtsberatung: Bei grösseren Konflikten verweist die App an den Mieterverband oder die Schlichtungsbehörde.
+- Anbieterin: Ryse Solutions KLG, Talackerstrasse 15, 5037 Muhen, Schweiz
+- Kontakt: support@mietblick-app.ch
+
+## Was mietblick kann
+
+- Mietvertrag als Foto oder PDF einlesen und zu jeder Angabe die Seite nennen
+- Nächsten Kündigungstermin und die Frist für den Brief berechnen
+- Zeigen, ob bei gesunkenem Referenzzins eine tiefere Miete möglich ist
+- Nebenkostenabrechnung gegen die Akonto-Zahlungen rechnen
+- Sachliche Entwürfe für Nachrichten an die Verwaltung schreiben
+- Zustand der Wohnung mit Foto und Datum festhalten
+
+## Ratgeber
+
+- [Alle Themen](https://mietblick-app.ch/ratgeber/): Mietrecht, einfach erklärt
+- [Muss ich nach zwei Jahren neu streichen?](https://mietblick-app.ch/ratgeber/streichen.html)
+- [Wer zahlt, wenn der Abfluss verstopft?](https://mietblick-app.ch/ratgeber/abfluss.html)
+- [Der Herd ist defekt. Muss der Vermieter ihn ersetzen?](https://mietblick-app.ch/ratgeber/herd.html)
+- [Darf ich eine Lampe selbst montieren?](https://mietblick-app.ch/ratgeber/lampe.html)
+- [Wie lange habe ich Zeit, eine Nebenkostenabrechnung zu prüfen?](https://mietblick-app.ch/ratgeber/nebenkosten.html)
+
+## Seiten
+
+- [Startseite](https://mietblick-app.ch/): was die App kann und wo sie aufhört
+- [Support](https://mietblick-app.ch/support.html)
+- [Nutzungsbedingungen](https://mietblick-app.ch/nutzungsbedingungen.html), [Datenschutz](https://mietblick-app.ch/datenschutz.html) und [Impressum](https://mietblick-app.ch/impressum.html)
